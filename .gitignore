@@ -1,0 +1,17 @@
+PROJECT.md
+PROJECT.old.md
+REVIEW.md
+FIXES.md
+job_description.MD
+src/precheck.py
+outputs/precheck.csv
+data/
+*.dta
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
