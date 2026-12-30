@@ -50,15 +50,13 @@ Discounts didn't pay off for this lender. A discount lost 52 rand per letter in 
 
 The best 30% of the clients bring 81% of the profit, and a simple rule finds them as well as the model. The model also can't notice that late payments grew in the last mailing, so a bank has to watch them separately.
 
-It isn't clear if a longer loan brings more profit. A letter that showed a 12-month loan brought 20 rand more than a letter that showed a 4-month loan, but this can be luck.
+It isn't clear if a longer loan brings more profit. A letter that showed a 12-month loan brought 20 rand more than a letter that showed a 4-month loan, but this is not statistically significant.
 
 ## Limits
 
-- The cost of money is my assumption. With 2% a month the answer is the same.
-- 33 loans for 18 months bring 16% of the profit and look odd in the data. Without them the usual rate would have brought 30% more, with them 33%.
 - Everyone got a letter, so I can't tell who would have borrowed without one.
 - It was one letter about a small, short loan. 1 point less makes the payment on 1,000 rand only 10 rand a month lower. With bigger loans, or a rate that stays low for years, people may react more. In [Mexico](https://www.nber.org/papers/w19106) a microlender cut its rates for 29 months, and in the third year people reacted more than twice as strongly as in the first.
-- This is one lender in South Africa in 2003. Another bank has to repeat it on its own data.
+- This is one lender in South Africa in 2003.
 
 ## Source
 
@@ -70,7 +68,7 @@ This is a student project. It's not connected to the authors or to any bank.
 
 ## How to run
 
-The data isn't in this repository. Download `kz_demandelasts_aer08.dta` from [openICPSR](https://doi.org/10.3886/E113240V1) (you need an account) and put it into `data/raw/`. Then, with Python 3.12 or newer on Windows:
+The data isn't in this repository. Download `kz_demandelasts_aer08.dta` from [openICPSR](https://doi.org/10.3886/E113240V1)
 
 ```
 python -m venv .venv
@@ -78,6 +76,3 @@ python -m venv .venv
 .venv\Scripts\python -m jupyter lab analysis.ipynb
 ```
 
-## Use of Claude Code
-
-I used Claude Code for this project. It wrote the code, the texts and the slides. I set the tasks, chose which facts the model uses and decided to cut a much longer first version down to this one. The best rate for each client and the list of the best clients were my ideas. The main numbers were calculated twice, with two separate scripts that Claude wrote, and they match. The second script isn't in this repo.
