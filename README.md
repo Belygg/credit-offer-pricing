@@ -70,9 +70,3 @@ This is a student project. It's not connected to the authors or to any bank.
 
 The data isn't in this repository. Download `kz_demandelasts_aer08.dta` from [openICPSR](https://doi.org/10.3886/E113240V1)
 
-```
-python -m venv .venv
-.venv\Scripts\python -m pip install -r requirements.txt
-.venv\Scripts\python -m jupyter lab analysis.ipynb
-```
-
