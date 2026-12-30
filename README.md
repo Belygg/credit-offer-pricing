@@ -20,7 +20,7 @@ Each risk group had its own usual rate. I compared letters close to that rate (a
 | Medium | 9.75% | 15.9% | 15.2% | -27 (-45 to -10) |
 | High | 11.75% | 4.1% | 5.1% | -2 (-4 to 1) |
 
-Profit is the interest minus the cost of the money (I assumed 1% of the loan a month) minus late payments. A client who didn't borrow counts as 0. The rates were random only inside a risk group and a mailing, so I compare clients only there. That's why the change isn't exactly one bar of the chart minus the other.
+I calculated profit as the interest minus the cost of the money minus late payments, I assumed cost of money is 1% of the loan a month since there is no data on it. A client who didn't borrow counts as 0. The rates were random only inside a risk group and a mailing, so I compare clients only there. That's why the change isn't exactly one bar of the chart minus the other.
 
 With a discount about 1 more client out of 100 borrows in low and high risk, but each loan earns a third to a half less. The elasticity is -0.27, so a 10% lower rate brings only about 2.7% more borrowers. For high risk the interval includes zero, so there is no clear loss, but no gain either. A discount didn't pay off in any of the three groups.
 
