@@ -1,7 +1,7 @@
 # Do loan discounts pay off?
 
 In 2003 a lender in South Africa mailed loan offers to 53,810 former clients, each with a random interest rate. The loans were small and short, typically 1,000 rand (about $150) for 4 months. I used the public data of this experiment to check if discounts pay off, who should get a letter first and if a longer loan brings more profit.
-
+# Discoveries
 - Discounts lose money. With the usual rate for everyone the mailing would have earned 33% more.
 - The best 30% of the clients bring 81% of the profit, and a simple rule finds them as well as a model.
 - It isn't clear if a longer loan brings more profit. Letters with an example of a 12-month loan brought 20 rand more than letters with an example of a 4-month loan, but this can be luck.
